@@ -1,0 +1,16 @@
+#key	value
+name	Action Party
+byline	Where People's Progress is Paramount
+year	2018
+
+safeName	actionparty
+iconName	Action Party, India
+siteMenuName	APPP Home
+
+description	The Indian National Party - Action Party for Peoples' Progress.
+footer-message	Action Party for Peoples' Progress
+
+sections	languages, whois
+
+local-url	http://localhost/dawn/missions/global/actionparty/
+live-url	https://actionparty.amadeusweb.in/
